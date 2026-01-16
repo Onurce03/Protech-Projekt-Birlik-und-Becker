@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="Doenerladen.DoenerladenGUI">
+  <grid id="27dc6" binding="mainPanel" layout-manager="GridLayoutManager" row-count="14" column-count="11" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+    <margin top="0" left="0" bottom="0" right="0"/>
+    <constraints>
+      <xy x="46" y="40" width="614" height="424"/>
+    </constraints>
+    <properties>
+      <background color="-1713731"/>
+      <enabled value="true"/>
+      <foreground color="-11279054"/>
+    </properties>
+    <border type="none"/>
+    <children>
+      <component id="b45aa" class="javax.swing.JComboBox" binding="comboBox1" default-binding="true">
+        <constraints>
+          <grid row="0" column="1" row-span="1" col-span="4" vsize-policy="0" hsize-policy="1" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-1713731"/>
+          <editable value="false"/>
+        </properties>
+      </component>
+      <component id="80b58" class="javax.swing.JRadioButton" binding="rbHaehnchen">
+        <constraints>
+          <grid row="3" column="4" row-span="3" col-span="1" vsize-policy="0" hsize-policy="1" anchor="9" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-1713731"/>
+          <text value="Hähnchen"/>
+        </properties>
+      </component>
+      <component id="54f3f" class="javax.swing.JCheckBox" binding="checkBox1" default-binding="true">
+        <constraints>
+          <grid row="6" column="4" row-span="2" col-span="5" vsize-policy="0" hsize-policy="1" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-1713731"/>
+          <text value="Wenn Ja, ankreuzen"/>
+        </properties>
+      </component>
+      <component id="5a845" class="javax.swing.JComboBox" binding="comboBox2" default-binding="true">
+        <constraints>
+          <grid row="8" column="4" row-span="1" col-span="5" vsize-policy="0" hsize-policy="1" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-1713731"/>
+          <model/>
+        </properties>
+      </component>
+      <component id="8319c" class="javax.swing.JButton" binding="bestellungHinzufügenButton" default-binding="true">
+        <constraints>
+          <grid row="9" column="0" row-span="1" col-span="3" vsize-policy="0" hsize-policy="1" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-1751463"/>
+          <text value="(Bestellung hinzufügen)"/>
+        </properties>
+      </component>
+      <component id="a8630" class="javax.swing.JTextField" binding="textField5">
+        <constraints>
+          <grid row="10" column="0" row-span="1" col-span="3" vsize-policy="0" hsize-policy="0" anchor="8" fill="1" indent="0" use-parent-layout="false">
+            <preferred-size width="150" height="-1"/>
+          </grid>
+        </constraints>
+        <properties>
+          <background color="-1713731"/>
+          <editable value="false"/>
+          <enabled value="true"/>
+          <foreground color="-13947600"/>
+          <text value="Ausgabe:"/>
+        </properties>
+      </component>
+      <component id="95e5a" class="javax.swing.JLabel" binding="lblUmsatz">
+        <constraints>
+          <grid row="13" column="0" row-span="1" col-span="3" vsize-policy="0" hsize-policy="1" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value="(Rechnung)"/>
+        </properties>
+      </component>
+      <scrollpane id="d08a">
+        <constraints>
+          <grid row="11" column="0" row-span="1" col-span="3" vsize-policy="7" hsize-policy="1" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties/>
+        <border type="none"/>
+        <children>
+          <component id="e529f" class="javax.swing.JTextArea" binding="taAusgabe">
+            <constraints/>
+            <properties>
+              <background color="-1841691"/>
+              <editable value="false"/>
+              <text value=""/>
+            </properties>
+          </component>
+        </children>
+      </scrollpane>
+      <component id="f156" class="javax.swing.JLabel" binding="Text1">
+        <constraints>
+          <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="10" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <horizontalAlignment value="10"/>
+          <horizontalTextPosition value="11"/>
+          <text value="Produkt:"/>
+        </properties>
+      </component>
+      <component id="9e107" class="javax.swing.JLabel" binding="text2">
+        <constraints>
+          <grid row="1" column="0" row-span="1" col-span="2" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="10" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value="Anzahl:"/>
+        </properties>
+      </component>
+      <component id="25649" class="javax.swing.JLabel" binding="text3">
+        <constraints>
+          <grid row="3" column="0" row-span="1" col-span="3" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="10" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value="Fleisch:"/>
+        </properties>
+      </component>
+      <component id="5fdf5" class="javax.swing.JLabel" binding="text4">
+        <constraints>
+          <grid row="7" column="0" row-span="1" col-span="3" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="10" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value="extra Käse:"/>
+        </properties>
+      </component>
+      <component id="a4edc" class="javax.swing.JLabel" binding="text5">
+        <constraints>
+          <grid row="8" column="0" row-span="1" col-span="3" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="10" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value="Getränk:"/>
+          <verticalAlignment value="0"/>
+        </properties>
+      </component>
+      <component id="29deb" class="javax.swing.JSpinner" binding="spinner1" default-binding="true">
+        <constraints>
+          <grid row="1" column="2" row-span="2" col-span="3" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-1713731"/>
+          <foreground color="-1713731"/>
+        </properties>
+      </component>
+      <component id="da51e" class="javax.swing.JRadioButton" binding="rbKalb">
+        <constraints>
+          <grid row="3" column="8" row-span="1" col-span="1" vsize-policy="0" hsize-policy="1" anchor="1" fill="1" indent="5" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-1713731"/>
+          <horizontalAlignment value="10"/>
+          <horizontalTextPosition value="2"/>
+          <selected value="false"/>
+          <text value="Kalb"/>
+          <verticalAlignment value="3"/>
+        </properties>
+      </component>
+      <component id="1f65d" class="javax.swing.JRadioButton" binding="bestellungAbschickenButton">
+        <constraints>
+          <grid row="12" column="8" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-11475650"/>
+          <selected value="false"/>
+          <text value="Bestellung abschicken!"/>
+        </properties>
+      </component>
+      <component id="4c705" class="javax.swing.JTextField" binding="textField1" default-binding="true">
+        <constraints>
+          <grid row="4" column="8" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+            <preferred-size width="150" height="-1"/>
+          </grid>
+        </constraints>
+        <properties>
+          <text value=""/>
+        </properties>
+      </component>
+    </children>
+  </grid>
+</form>
